@@ -1,0 +1,1 @@
+These are the roles and accountabilities that are shared among the EarthCube Program Office Staff
