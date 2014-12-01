@@ -1,4 +1,4 @@
-#### Website Content and Curation Leader (Front Page Stuff)
+#### Website Content and Curation Leader
 
       * Purpose: to administer the distributed curation capabilities of the website
       * Accountabilities:
