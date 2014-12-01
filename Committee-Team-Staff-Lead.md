@@ -5,7 +5,7 @@
       * Sending E-mail; sending and responding to listserv,
       * Maintaining Committee Workspace (monitoring content, updating content after meetings)
       * Creating Doodle Polls for Committee’s meetings
-      * BECOMES CALL MANAGER (see role)
+      * BECOMES CALL MANAGER (see role)[https://github.com/earthcube/ProgramOfficeRoles/wiki/Call-Manager]
       * Leading support point on committee calls, and
       * sends out agendas at least 24 hours beforehand
       * Reminding Notetaker to be on committee calls
