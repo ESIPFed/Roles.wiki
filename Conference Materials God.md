@@ -1,4 +1,4 @@
-#### Materials Creator
+#### Conference Materials God
 
          * Purpose: creation of presentation, publication, or “swag” materials for meetings
          * Accountabilities:
