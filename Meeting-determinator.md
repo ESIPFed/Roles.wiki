@@ -1,6 +1,6 @@
 #### Meeting determinator
-      * Purpose: EarthCube Meeting strategist
+      * Purpose: ESIP Meeting strategist
     * Accountabilities:
 *       * determining strategy for attending which meetings
-*       * working with EarthCube Storyteller to get relevant materials
-*       * curating meeting page on EC website
+*       * working with ESIP Storyteller to get relevant materials
+*       * curating meeting page on ESIP website
