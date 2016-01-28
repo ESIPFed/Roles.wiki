@@ -1,6 +1,6 @@
 #### Election manager
 
-      * Purpose: To facilitate effective elections for committees and other units of EC
+      * Purpose: To facilitate effective elections for committees and other units of ESIP
       * Accountabilities:
 *       * gathering info from Committee Leader
 *       * setting up election service on web
@@ -10,3 +10,4 @@
 
 PROPOSED ADDITION:
 * Managing email lists of nominees to send winner/loser emails.
+* C&B Chair supported 
