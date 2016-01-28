@@ -1,1 +1,25 @@
-Welcome to the CrewRoles wiki!
+Welcome to the ESIP Crew Roles wiki - 
+
+These roles are just a start. Other functions: 
+
+* Sponsorship (meeting/general) 
+* Member Highlights
+* Student Fellow roles
+* Student Fellow advising roles 
+* Reporting 
+** Analytics reporting - content reporting 
+** Financial reporting 
+* Proposal development
+* Cross-cluster fertilization (Connector)
+* Blog 
+* List-servs (Prefer use of phrase Mailing List Management or MLM instead of list-serv - listserv is a trademarked name)
+* Event app - setup, future development (open source?), training
+* Special projects (Bruce - ideas on how roles fit here?)
+* Registration desk
+* Maintain meeting equipment (organize, store, ship)
+* Membership management (Welcome Wagon?)
+** Database
+** Welcome packet
+
+
+
