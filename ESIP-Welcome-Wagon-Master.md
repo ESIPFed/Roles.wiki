@@ -1,4 +1,4 @@
-#### EarthCube Welcome Wagon Master
+#### ESIP Welcome Wagon Master
 
 * Purpose: Onboard new members to the website, add buzz and personal touch
 * Accountabilities:
