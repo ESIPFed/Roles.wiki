@@ -4,7 +4,7 @@ These roles are just a start. Other functions:
 
 * Sponsorship (meeting/general) 
 * Member Highlights
-* Student Fellow roles
+* Define Student Fellow roles
 * Student Fellow advising roles 
 * Reporting 
 ** Analytics reporting - content reporting 
@@ -20,6 +20,12 @@ These roles are just a start. Other functions:
 * Membership management (Welcome Wagon?)
 ** Database
 ** Welcome packet
+* Ignite Coordination
+* Community innovation?? 
+* Evaluation/Activity assessment  
+* Facilitate ESIP Collab Area planning 
+* Meeting Schedule Wrangler
+* ... 
 
 
 
