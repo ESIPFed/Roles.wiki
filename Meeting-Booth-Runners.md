@@ -8,3 +8,4 @@
 *       * Live-tweet throughout meeting with event’s hashtag
 *       * co-ordinate with conference manager to get booth shipped both ways
 *       * check travel matrix for accuracy
+*       * work with community to set up demos and showcase ESIP work
