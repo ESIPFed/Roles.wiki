@@ -30,7 +30,21 @@ These roles are just a start. Other functions:
 * Travel Reimbursement
 * Board Roles??
 * ESIP Leadership Roles?? 
-* ... 
+* Budgeting
+* HR/Personnel administration
+* Monday Update newsletter
+* Student Fellow program admin
+* Student Fellow technical training
+* Communication
+* Design work
+* Mailing list management
+* WebEx/GoToMeeting administration
+* Mobile app for meetings
+* New cluster setup & introductions
+* YouTube site administration
+* Equipment acquisition, maintenance, inventory, storage, shipping
+* ImHere researcher collaboration project
+* Project/systems documentation/organization/best practices
 
 
 
