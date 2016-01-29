@@ -1,1 +1,1 @@
-These are the roles and accountabilities that are shared among the EarthCube Program Office Staff
+These are the roles and accountabilities that are shared among the ESIP Staff, leadership and community
