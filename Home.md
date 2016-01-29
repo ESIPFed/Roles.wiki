@@ -25,6 +25,9 @@ These roles are just a start. Other functions:
 * Evaluation/Activity assessment  
 * Facilitate ESIP Collab Area planning 
 * Meeting Schedule Wrangler
+* Testbed
+* FUNding Friday
+* Travel Reimbursement
 * ... 
 
 
