@@ -29,6 +29,7 @@ These roles are just a start. Other functions:
 * FUNding Friday
 * Travel Reimbursement
 * Board Roles??
+* ESIP Leadership Roles?? 
 * ... 
 
 
