@@ -25,7 +25,8 @@ These roles are just a start. Other functions:
 * Evaluation/Activity assessment  
 * Facilitate ESIP Collab Area planning 
 * Meeting Schedule Wrangler
-* Testbed
+* Testbed Incubation Projects - oversight, RFP management, convening process for project vetting
+* Testbed Evaluation Framework Projects - oversight, relationship management, work management, reporting
 * FUNding Friday
 * Travel Reimbursement
 * Board Roles??
