@@ -2,56 +2,50 @@ Welcome to the ESIP Community Roles wiki -
 
 These roles are just a start. Note: As you add to the list if you would make these wiki pages. 
 
-Other functions: 
-
-* [[Sponsorship (meeting/general)]] 
-
-* [[Define Student Fellow roles]]
-* [[Student Fellow advising roles ]]
-* [[Reporting]]
-** [[Analytics reporting - content reporting]] 
-** [[Financial reporting]] 
-* [[Proposal development]]
-
-* [[Blog]] 
-* [[Mailing List Management]] 
+Special Projects 
 * [[Special projects]] (Bruce - ideas on how roles fit here?)
 * [[ImHere researcher collaboration project]]
-
 * [[Testbed Incubation Projects]] - oversight, RFP management, convening process for project vetting
 * [[Testbed Evaluation Framework Projects]] - oversight, relationship management, work management, reporting
 * [[FUNding Friday]]
+* [[Community innovation]] 
 
+Administrative
 * [[Travel Reimbursement]]
 * [[Board Roles??]]
 * [[Budgeting]]
 * [[HR/Personnel administration]]
+* [[Sponsorship (meeting/general)]] 
+* [[Reporting]]
+* [[Financial reporting]] 
+* [[Proposal development]]
 
 
 Student Fellows
 * [[Student Fellow program admin]]
 * [[Student Fellow technical training]]
 * [[Student Fellow Meeting training + management]]
+* [[Define Student Fellow roles]]
+* [[Student Fellow advising roles ]]
 
-
+Infrastructure
 * [[Mailing list management]]
+* [[Mailing List Management]] 
 * [[WebEx/GoToMeeting administration]]
-
 * [[YouTube site administration]]
 * [[Equipment acquisition, maintenance, inventory, storage, shipping]]
 * [[Project/systems documentation/organization/best practices]]
 
-
-
-Content Generation
+Content Generation/Communication
 * [[Monday Update newsletter]]
 * [[ESIP Interviews]]
 * [[Member Highlights]]
 * [[Communication]]
 * [[Design work]]
-* [[Community innovation]] 
 * [[Evaluation/Activity assessment]]  
 * [[Facilitate ESIP Collab Area planning]] 
+* [[Analytics reporting - content reporting]] 
+* [[Blog]] 
 
 ESIP Members
 * [[Member Database]]
@@ -60,7 +54,6 @@ ESIP Members
 ** [[Database]]
 ** [[Welcome packet]]
 * [[ESIP 101 Presentation]]
-
 
 Collaboration Areas
 * [[Cluster, Committee, Working Group project facilitation]]
@@ -76,7 +69,6 @@ Meeting Roles
 * [[Live-streaming video (4 sessions in 3 days), concurrent with set up & monitoring of WebEx;
 * [[Edit of YouTube video after live-stream is over;
 * [[Deal with emergency House AV & Internet connection issues;
-
 * ImHere Session Check In & beacon tracking project.(Consolidate check-in to one method)
 * [[Registration desk]]
 * [[Maintain meeting equipment]] (organize, store, ship)
