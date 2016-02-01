@@ -1,0 +1,1 @@
+A broad survey of the Earth sciences community related to their domain expertise, computing environments, scientific software needs, data and software training and data sources. 
