@@ -20,6 +20,8 @@ Administrative
 * [[Reporting]]
 * [[Financial reporting]] 
 * [[Proposal development]]
+* [[Executive Committee Meeting Minutes]]
+* [[Executive Committee Meeting Agenda]]
 
 
 Student Fellows
