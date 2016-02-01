@@ -1,8 +1,10 @@
-Welcome to the ESIP Crew Roles wiki - 
+Welcome to the ESIP Community Roles wiki - 
 
-These roles are just a start. Other functions: 
+These roles are just a start. Note: As you add to the list if you would make these wiki pages. 
 
-* Sponsorship (meeting/general) 
+Other functions: 
+
+* [[Sponsorship (meeting/general)]] 
 * Member Highlights
 * Define Student Fellow roles
 * Student Fellow advising roles 
