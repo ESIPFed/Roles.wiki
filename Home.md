@@ -46,14 +46,6 @@ These roles are just a start. Other functions:
 * Equipment acquisition, maintenance, inventory, storage, shipping
 * ImHere researcher collaboration project
 * Project/systems documentation/organization/best practices
-* ESIP 101 Presentation
-* ESIP State of the Federation Slide Deck + Around the Fed. coordination
-* Student Fellow Meeting training + management
-* ESIP Interviews
-* Member Database
-* New Member Outreach
-* Cluster, Committee, Working Group project facilitation
-* Cluster, Committee, Working Group meeting scheduling
 
 Meeting Roles
 * Early morning room setups (6) - laptops, projectors, starfish, house audio;
