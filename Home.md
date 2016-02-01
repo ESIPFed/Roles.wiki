@@ -9,6 +9,7 @@ Special Projects
 * [[Testbed Evaluation Framework Projects]] - oversight, relationship management, work management, reporting
 * [[FUNding Friday]]
 * [[Community innovation]] 
+* [[Community survey]]
 
 Administrative
 * [[Travel Reimbursement]]
