@@ -3,7 +3,7 @@ Welcome to the ESIP Community Roles wiki -
 These roles are just a start. Note: As you add to the list if you would make these wiki pages. 
 
 Special Projects 
-* [[Special projects]] (Bruce - ideas on how roles fit here?)
+* [[Special projects]] (Bruce - ideas on how roles fit here? [B] Any time there is staff responsibility there is a role...)
 * [[ImHere researcher collaboration project]]
 * [[Testbed Incubation Projects]] - oversight, RFP management, convening process for project vetting
 * [[Testbed Evaluation Framework Projects]] - oversight, relationship management, work management, reporting
