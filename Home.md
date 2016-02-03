@@ -77,20 +77,13 @@ Pre-Meeting Roles
 * [[ESIP State of the Federation Slide Deck + Around the Fed. coordination]]
 
 Meeting Roles
-* [[Early morning room setups]] (6) - laptops, projectors, starfish, house audio;
-* [[Loading presentations]] onto presentation laptops;
-* [[WebEx set up]], initiation, monitoring (20 WebEx sessions at 3 day Winter Meeting, 35 at 4 day Summer Meeting);
-* [[Live-streaming video]] (4 sessions in 3 days), concurrent with set up & monitoring of WebEx;
-* [[Edit of YouTube video after live-stream]] is over;
-* [[Deal with emergency House AV ]] & Internet connection issues;
-* ImHere Session Check In & beacon tracking project.(Consolidate check-in to one method)
+* [[Early morning room setups]] (6) - laptops, projectors, starfish, house audio
+* [[Loading presentations]] onto presentation laptops
+* [[WebEx initiation, monitoring]]
+* [[Live-streaming video]]
+* [[Edit of YouTube video after live-stream]] is over
+* [[Deal with emergency House AV ]] & Internet connection issues
+* [[ImHere Session Check In & beacon tracking]]
 * [[Registration desk]]
-* [[Maintain meeting equipment]] (organize, store, ship)
-* [[Ignite Coordination]]
-* [[Meeting Schedule Wrangler]]
-* [[Event app - setup, future development (open source?), training]]
-* [[Mobile app for meetings]]
-* [[ESIP State of the Federation Slide Deck + Around the Fed. coordination]]
-
-
+* [[Mobile event app - last minute data imports]]
 
