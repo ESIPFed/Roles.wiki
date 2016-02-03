@@ -65,6 +65,8 @@ Collaboration Areas
 * [[ESIP Leadership Roles??]] 
 * [[Cross-cluster fertilization (Connector)]]
 
+Pre-Meeting Roles
+
 Meeting Roles
 * [[Early morning room setups]] (6) - laptops, projectors, starfish, house audio;
 * [[Loading presentations]] onto presentation laptops;
