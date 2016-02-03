@@ -5,6 +5,7 @@ These roles are just a start. Note: As you add to the list if you would make the
 Special Projects 
 * [[Special projects]] (Bruce - ideas on how roles fit here? [B] Any time there is staff responsibility there is a role...)
 * [[ImHere researcher collaboration project]]
+* [[Mobile event app - future development]] Open source?
 * [[Testbed Incubation Projects]] - oversight, RFP management, convening process for project vetting
 * [[Testbed Evaluation Framework Projects]] - oversight, relationship management, work management, reporting
 * [[FUNding Friday]]
@@ -66,22 +67,22 @@ Collaboration Areas
 
 Pre-Meeting Roles
 * [[Meeting Schedule Wrangler]]
-* [[WebEx set up]] for breakout sessions, plenaries
+* [[Mobile Event app - setup, data import]]
+* [[Remote participation session set up]] WebEx/GoToMeeting for breakout sessions, plenaries
 * [[Google+ event setup for live video stream]]
 * [[Live-stream video announcements, publicizing]]
-* ImHere Session Check In & beacon tracking project
+* [[ImHere Session Check In & beacon tracking project]]
 * [[Equipment packing & shipping]]
-* [[Ignite Coordination]]
-* [[Event app - setup, future development (open source?), training]]
 * [[ESIP State of the Federation Slide Deck + Around the Fed. coordination]]
+* [[Ignite Coordination]]
 
 Meeting Roles
-* [[Early morning room setups]] (6) - laptops, projectors, starfish, house audio
-* [[Loading presentations]] onto presentation laptops
-* [[WebEx initiation, monitoring]]
-* [[Live-streaming video]]
-* [[Edit of YouTube video after live-stream]] is over
-* [[Deal with emergency House AV ]] & Internet connection issues
-* [[ImHere Session Check In & beacon tracking]]
-* [[Registration desk]]
 * [[Mobile event app - last minute data imports]]
+* [[Registration desk]]
+* [[Early morning room setups]]
+* [[Loading presentations]] onto presentation laptops
+* [[Remote participation session initiation, monitoring]] Webex/GoTo
+* [[Live-streaming video]]
+* [[Edit of YouTube video after live-stream]]
+* [[ImHere Session Check In & beacon tracking]]
+* [[Deal with emergency House AV ]] & Internet connection issues
