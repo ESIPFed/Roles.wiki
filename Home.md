@@ -68,6 +68,13 @@ Collaboration Areas
 Pre-Meeting Roles
 * [[WebEx set up]] for breakout sessions, plenaries
 * [[Live-streaming video setup]] Google+ event setup
+* [[Live-streaming video announcements, publicizing]]
+* ImHere Session Check In & beacon tracking project
+* [[Maintain meeting equipment]] (organize, store, ship)
+* [[Ignite Coordination]]
+* [[Meeting Schedule Wrangler]]
+* [[Event app - setup, future development (open source?), training]]
+* [[ESIP State of the Federation Slide Deck + Around the Fed. coordination]]
 
 Meeting Roles
 * [[Early morning room setups]] (6) - laptops, projectors, starfish, house audio;
