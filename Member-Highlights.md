@@ -1,6 +1,6 @@
 * Contact ESIP members about their interest in a Member Highlight
 * Ask for the following information: 
-** Quick description of organization
+*: Quick description of organization
 * Link to org website
 * Interesting project/ESIP featured work/cool tool/little known fact about/Unsung heroes/other newsworthy items.
 * Reason you participate in ESIP
