@@ -42,7 +42,7 @@ Infrastructure
 
 Training
 * [[WebEx/GoToMeeting setup, use, best practices]] (Staff, Student Fellows, ESIP community)
-* [["Online Training for External Community Managers"]] [Online Training link](http://www.communityroundtable.com/services/community-management-training/external-community-manager-training/)
+* [[Online Training for External Community Managers]] ([Link is here](http://www.communityroundtable.com/services/community-management-training/external-community-manager-training/))
 
 Content Generation/Communication
 * [[Monday Update newsletter]]
