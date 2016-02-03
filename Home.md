@@ -37,7 +37,11 @@ Infrastructure
 * [[WebEx/GoToMeeting administration]]
 * [[YouTube site administration]]
 * [[Equipment acquisition, maintenance, inventory, storage]]
+* [[Software procurement/installation & upgrades on ESIP equip]]
 * [[Project/systems documentation/organization/best practices]]
+
+Training
+* [[WebEx/GoToMeeting setup, use, best practices]]
 
 Content Generation/Communication
 * [[Monday Update newsletter]]
@@ -67,6 +71,7 @@ Collaboration Areas
 
 Pre-Meeting Roles
 * [[Meeting Schedule Wrangler]]
+* [[Meeting registration admin]] (RegOnline)
 * [[Mobile Event app - setup, data import]]
 * [[Remote participation session set up]] (WebEx/GoToMeeting for breakout sessions, plenaries)
 * [[Google+ event setup for live video stream]]
@@ -86,3 +91,7 @@ Meeting Roles
 * [[Edit of YouTube video]] - after live-stream
 * [[ImHere Session Check In & beacon tracking]]
 * [[Emergency House AV issues]] (and Internet connection issues)
+
+Post-Meeting Roles
+*[[Meeting survey]]
+*[[ImHere analysis/distribution of data collected]]
