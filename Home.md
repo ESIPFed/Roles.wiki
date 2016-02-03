@@ -32,11 +32,10 @@ Student Fellows
 * [[Student Fellow advising roles ]]
 
 Infrastructure
-* [[Mailing list management]]
 * [[Mailing List Management]] 
 * [[WebEx/GoToMeeting administration]]
 * [[YouTube site administration]]
-* [[Equipment acquisition, maintenance, inventory, storage, shipping]]
+* [[Equipment acquisition, maintenance, inventory, storage]]
 * [[Project/systems documentation/organization/best practices]]
 
 Content Generation/Communication
@@ -66,13 +65,13 @@ Collaboration Areas
 * [[Cross-cluster fertilization (Connector)]]
 
 Pre-Meeting Roles
-* [[WebEx set up]] for breakout sessions, plenaries
-* [[Live-streaming video setup]] Google+ event setup
-* [[Live-streaming video announcements, publicizing]]
-* ImHere Session Check In & beacon tracking project
-* [[Maintain meeting equipment]] (organize, store, ship)
-* [[Ignite Coordination]]
 * [[Meeting Schedule Wrangler]]
+* [[WebEx set up]] for breakout sessions, plenaries
+* [[Google+ event setup for live video stream]]
+* [[Live-stream video announcements, publicizing]]
+* ImHere Session Check In & beacon tracking project
+* [[Equipment packing & shipping]]
+* [[Ignite Coordination]]
 * [[Event app - setup, future development (open source?), training]]
 * [[ESIP State of the Federation Slide Deck + Around the Fed. coordination]]
 
@@ -86,4 +85,3 @@ Meeting Roles
 * [[ImHere Session Check In & beacon tracking]]
 * [[Registration desk]]
 * [[Mobile event app - last minute data imports]]
-
