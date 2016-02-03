@@ -66,6 +66,8 @@ Collaboration Areas
 * [[Cross-cluster fertilization (Connector)]]
 
 Pre-Meeting Roles
+* [[WebEx set up]] for breakout sessions, plenaries
+* [[Live-streaming video setup]] Google+ event setup
 
 Meeting Roles
 * [[Early morning room setups]] (6) - laptops, projectors, starfish, house audio;
