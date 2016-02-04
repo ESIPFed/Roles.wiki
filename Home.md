@@ -11,6 +11,7 @@ Special Projects
 * [[FUNding Friday]]
 * [[Community innovation]] 
 * [[Community survey]]
+* [[Ignite Coordination]]
 
 Administrative
 * [[Travel Reimbursement]]
@@ -80,7 +81,7 @@ Pre-Meeting Roles
 * [[ImHere Session Check In & beacon tracking project]]
 * [[Equipment packing & shipping]]
 * [[ESIP State of the Federation]] (Slide Deck + Around the Fed. coordination)
-* [[Ignite Coordination]]
+
 
 Meeting Roles
 * [[Mobile event app - last minute data imports]]
