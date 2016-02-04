@@ -1,3 +1,7 @@
+* Purpose: Is...
+* Accountabilities:
+   
+
 * Contact ESIP members about their interest in an interview
 * Compose interview questions
 * Send questions to interviewee
