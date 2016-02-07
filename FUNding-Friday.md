@@ -1,4 +1,4 @@
-## ==Purpose==
+## Purpose
 The purpose and history are described on the ESIP wiki at http://wiki.esipfed.org/index.php/FUNding_Friday_Projects , and is organized by the ESIP Products & Services Committee
 
 ## Accountabilities
