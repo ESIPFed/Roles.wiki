@@ -1,5 +1,6 @@
 ## Purpose
-The purpose and history are described on the ESIP wiki at http://wiki.esipfed.org/index.php/FUNding_Friday_Projects , and is organized by the ESIP Products & Services Committee
+* The purpose and history are described on the ESIP wiki at http://wiki.esipfed.org/index.php/FUNding_Friday_Projects , and is organized by the ESIP Products & Services Committee
+* We've talked about having a FUNding Friday "Rules" page - seems like some of the rules are captured at this [FUNding Friday 2011](http://wiki.esipfed.org/index.php/FUNding_Friday_2011) page; perhaps we move this to the Projects page in the previous bullet? 
 
 ## Accountabilities
 * Work with Visioneers and ESIP staff to determine optimal location and timing for the event
@@ -12,7 +13,7 @@ The purpose and history are described on the ESIP wiki at http://wiki.esipfed.or
 * Event host: arrive at FUNding Friday event early, talk with venue staff to verify their understanding of food/bev and time logistics, set out markers/posters, possibly arrange table space
 * Greet participants upon arrival
 * Kick off event by asking participants to introduce themselves, their research interests, and why they are here at FUNding Friday
-* Explain FUNding Friday rules (see http://wiki.esipfed.org/index.php/FUNding_Friday_Projects - should update this page to include rules, as well as 2014-2015 winners, the latter which are currently posted to the Testbed Projects page at http://wiki.esipfed.org/index.php/Past_Testbed_Tasks)
+* Explain FUNding Friday rules
 * As participants work on posters, answer questions, encourage dialog, set jovial, collaborative, fun mood
 * Determine how posters should arrive to Friday voting session the next day - time, place, if participants will deliver them vs. someone else
 * Next day, arrive at FUNding Friday voting event early to confirm posters are up, help if questions/changes to plan  have occurred
