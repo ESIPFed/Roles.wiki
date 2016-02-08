@@ -75,6 +75,7 @@ Collaboration Areas
 
 Pre-Meeting Roles
 * [[Meeting Schedule Wrangler]]
+* [[Invite Speakers]]
 * [[Meeting registration admin]] (RegOnline)
 * [[Mobile Event app - setup, data import]]
 * [[Remote participation session set up]] (WebEx/GoToMeeting for breakout sessions, plenaries)
@@ -82,9 +83,11 @@ Pre-Meeting Roles
 * [[Live-stream video announcements, publicizing]]
 * [[ImHere Session Check In & beacon tracking project]]
 * [[Equipment packing & shipping]]
-* Order swag 
+* [[Order swag]]
 * [[ESIP State of the Federation]] (Slide Deck + Around the Fed. coordination)
-
+* [[Travel/Lodging for ESIP paid people]]
+* [[Review & sign contracts a/v, f/b, hotel, venue]]
+* [[Order awards ]]
 
 Meeting Roles
 * [[Mobile event app - last minute data imports]]
@@ -96,7 +99,11 @@ Meeting Roles
 * [[Edit of YouTube video]] - after live-stream
 * [[ImHere Session Check In & beacon tracking]]
 * [[Emergency House AV issues]] (and Internet connection issues)
+* [[Identify no shows]]
 
 Post-Meeting Roles
 * [[Meeting survey]]
 * [[ImHere analysis/distribution of data collected]]
+* [[Invoice supplies & reorder]]
+* [[Complete venue surveys]]
+* [[Review/pay final bills]]
