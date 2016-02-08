@@ -82,6 +82,7 @@ Pre-Meeting Roles
 * [[Live-stream video announcements, publicizing]]
 * [[ImHere Session Check In & beacon tracking project]]
 * [[Equipment packing & shipping]]
+* Order swag 
 * [[ESIP State of the Federation]] (Slide Deck + Around the Fed. coordination)
 
 
