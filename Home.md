@@ -82,23 +82,28 @@ Pre-Meeting Roles
 * [[Google+ event setup for live video stream]]
 * [[Live-stream video announcements, publicizing]]
 * [[ImHere Session Check In & beacon tracking project]]
+* [[ESIP State of the Federation]] (Slide Deck + Around the Fed. coordination)
 * [[Equipment packing & shipping]]
 * [[Order swag]]
-* [[ESIP State of the Federation]] (Slide Deck + Around the Fed. coordination)
 * [[Travel/Lodging for ESIP paid people]]
-* [[Review & sign contracts a/v, f/b, hotel, venue]]
-* [[Order awards ]]
+* [[Review & sign contracts a/v, f/b, hotel, poster boards, venue]]
+* [[Order awards]]
+* [[Name badges, drink tickets, special meal tickets]]
+
 
 Meeting Roles
 * [[Mobile event app - last minute data imports]]
 * [[Registration desk]]
 * [[Early morning room setups]]
+* [[Daily schedule, f/b reviews]]
 * [[Loading presentations]] - onto presentation laptops
 * [[Remote participation session initiation, monitoring]] (Webex/GoToMeeting)
 * [[Live-streaming video]]
 * [[Edit of YouTube video]] - after live-stream
 * [[ImHere Session Check In & beacon tracking]]
 * [[Emergency House AV issues]] (and Internet connection issues)
+* [[Pack/ship awards to recipients]]
+* [[Pack/ship supplies to FL]]
 * [[Identify no shows]]
 
 Post-Meeting Roles
