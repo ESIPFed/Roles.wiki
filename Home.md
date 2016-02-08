@@ -75,6 +75,7 @@ Collaboration Areas
 
 Pre-Meeting Roles
 * [[Meeting Schedule Wrangler]]
+* [[Timeline of events]] (Registration opens, sessions, posters)
 * [[Invite Speakers]]
 * [[Meeting registration admin]] (RegOnline)
 * [[Mobile Event app - setup, data import]]
@@ -89,6 +90,8 @@ Pre-Meeting Roles
 * [[Review & sign contracts a/v, f/b, hotel, poster boards, venue]]
 * [[Order awards]]
 * [[Name badges, drink tickets, special meal tickets]]
+* [[Print all material/schedules]]
+* [[Find local restaurants for side dinners/meeting]]
 
 
 Meeting Roles
