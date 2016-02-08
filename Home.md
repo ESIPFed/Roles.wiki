@@ -12,6 +12,7 @@ Special Projects
 * [[Community innovation]] 
 * [[Community survey]]
 * [[Ignite Coordination]]
+* [[Slack team setup & integration]]
 
 Administrative
 * [[Travel Reimbursement]]
@@ -24,7 +25,7 @@ Administrative
 * [[Proposal development]]
 * [[Executive Committee Meeting Minutes]]
 * [[Executive Committee Meeting Agenda]]
-
+* [[Define/document staff member goals]] for upcoming quarter
 
 Student Fellows
 * [[Student Fellow program admin]]
@@ -40,6 +41,7 @@ Infrastructure
 * [[Equipment acquisition, maintenance, inventory, storage]]
 * [[Software procurement/installation & upgrades on ESIP equip]]
 * [[Project/systems documentation/organization/best practices]]
+* [[ESIP Commons spam control]] (Regularly delete spam messages/accounts)
 
 Training
 * [[WebEx/GoToMeeting setup, use, best practices]] (Staff, Student Fellows, ESIP community)
@@ -95,5 +97,5 @@ Meeting Roles
 * [[Emergency House AV issues]] (and Internet connection issues)
 
 Post-Meeting Roles
-*[[Meeting survey]]
-*[[ImHere analysis/distribution of data collected]]
+* [[Meeting survey]]
+* [[ImHere analysis/distribution of data collected]]
