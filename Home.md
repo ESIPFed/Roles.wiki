@@ -115,3 +115,4 @@ Post-Meeting Roles
 * [[Invoice supplies & reorder]]
 * [[Complete venue surveys]]
 * [[Review/pay final bills]]
+* [[Find next years Meeting venues & hotels]]
