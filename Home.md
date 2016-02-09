@@ -99,9 +99,10 @@ Meeting Roles
 * [[Registration desk]]
 * [[Early morning room setups]]
 * [[Afternoon room breakdown]]
-* [[Daily schedule, f/b reviews]]
 * [[Loading presentations]] - onto presentation laptops
 * [[Remote participation session initiation, monitoring]] (Webex/GoToMeeting)
+* [[Session room responsibilities]] (Merging all 4 of the preceding)
+* [[Daily schedule, f/b reviews]]
 * [[Live-streaming video]]
 * [[Edit of YouTube video]] - after live-stream
 * [[ImHere Session Check In & beacon tracking]]
