@@ -1,4 +1,7 @@
-Get equipment out of lockup, set up plenary and breakout rooms.
+
+### Morning -  
+
+Get equipment out of lockup, set up room prior to session start.
 
 Room equipment:
 - Macbook with power cable  
@@ -9,11 +12,16 @@ Room equipment:
 Room setup:
 - Start up Macbook and projector.  
 - Verify Internet connection on Macbook.  
-- Verify good screen display on projector.  
-- Start remote participation session (WebEx of GoToMeeting), if there is to be one.  
+- Verify screen display on projector.  
+- Start remote participation session (WebEx or GoToMeeting), if there is to be one.  
 - From another computer, log on to remote participation session just started; verify that it is running.  
+- Assist presenter(s) with loading their presentation(s) onto Macbook.
 
-Collect equipment from plenary & breakout rooms and return to lockup.  
+### Mid-day -  
 
-End remote participation session (WebEx/GoTo), if running.
+Terminate morning remote participation session (WebEx/GoTo), Start afternoon remote session.  
 
+### Evening -  
+
+End remote participation session (WebEx/GoTo), if running.  
+Collect equipment and return it to lockup.  
