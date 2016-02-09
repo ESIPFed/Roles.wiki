@@ -12,3 +12,8 @@ Room setup:
 - Verify good screen display on projector.  
 - Start remote participation session (WebEx of GoToMeeting), if there is to be one.  
 - From another computer, log on to remote participation session just started; verify that it is running.  
+
+Collect equipment from plenary & breakout rooms and return to lockup.  
+
+End remote participation session (WebEx/GoTo), if running.
+
