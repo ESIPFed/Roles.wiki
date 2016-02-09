@@ -98,6 +98,7 @@ Meeting Roles
 * [[Mobile event app - last minute data imports]]
 * [[Registration desk]]
 * [[Early morning room setups]]
+* [[Afternoon room breakdown]]
 * [[Daily schedule, f/b reviews]]
 * [[Loading presentations]] - onto presentation laptops
 * [[Remote participation session initiation, monitoring]] (Webex/GoToMeeting)
