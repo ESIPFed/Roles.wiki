@@ -1,15 +1,10 @@
 Get equipment out of lockup, set up plenary and breakout rooms.
 
-Plenary room equipment:
+Room equipment:
 - Macbook with power cable  
 - VGA dongle for projector  
 - Starfish USB mic/speaker device  
-
-Breakout room equipment:
-- Macbook with power cable  
-- VGA dongle for projector  
-- Starfish USB mic/speaker device  
-- Projector with power cord  
+- Projector with power cord (not for plenary room)  
 
 Room setup:
 - Start up Macbook and projector.  
