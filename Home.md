@@ -3,7 +3,7 @@ Welcome to the ESIP Community Roles wiki -
 These roles are just a start. Note: As you add to the list if you would make these wiki pages. 
 
 Special Projects 
-* [[Special projects]] (Bruce - ideas on how roles fit here? [B] Any time there is staff responsibility there is a role...)
+* [[Special projects - Project Manager]] (Bruce - ideas on how roles fit here? [B] Any time there is staff responsibility there is a role...)
 * [[ImHere researcher collaboration project]]
 * [[Mobile event app - future development]] (Open source?)
 * [[Testbed Incubation Projects]] - oversight, RFP management, convening process for project vetting
